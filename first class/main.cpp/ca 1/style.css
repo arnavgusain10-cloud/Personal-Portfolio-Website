@@ -1,0 +1,125 @@
+/* General Resets and Layout */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #2b2b48; /* Dark purple/navy outer background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 650px;
+}
+
+/* Card Styling */
+.form-card {
+  background-color: #f3f3f5;
+  border: 1.5px solid #4a4d6d;
+  border-radius: 4px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Titles and Text */
+.title {
+  text-align: center;
+  color: #1a1a1a;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #333;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+/* Form Layout */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+/* Inputs and Textareas */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 8px 12px;
+  background-color: #c9d5e3; /* Light bluish-gray input background */
+  border: 1px solid #728096;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+input:focus,
+textarea:focus {
+  background-color: #dce5f0;
+  border-color: #3182ce;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Small note text */
+.note-text {
+  font-size: 11px;
+  color: #666;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+/* Submit Button */
+.button-container {
+  text-align: center;
+}
+
+.submit-btn {
+  background-color: #2c2d52; /* Dark indigo/navy button color */
+  color: #ffffff;
+  border: none;
+  padding: 8px 24px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #1e1f3b;
+}
